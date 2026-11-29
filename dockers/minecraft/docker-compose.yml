@@ -9,9 +9,15 @@ services:
     ports:
       - "25565:25565"
     environment:
-      EULA: "TRUE"
-      MEMORY: "2048M"
-      MAX_PLAYERS: "10"
-      ONLINE_MODE: "false"
+      TYPE: FABRIC
+      EULA: TRUE
+      MEMORY: 4096M
+      MAX_PLAYERS: 10
+      ONLINE_MODE: false
+      REMOVE_OLD_MODS: TRUE
+    # VERSION: 1.26.3
+    # FORGE_VERSION: 1.12.2
     volumes:
-      - "./data:/data"
+      - "${DATA_DIR}:/data"
+      - "${PLUGINS_DIR}:/plugins"
+      - "${MODS_DIR}:/mods"

@@ -1,0 +1,21 @@
+services:
+  mc:
+    restart: unless-stopped
+    image: itzg/minecraft-server:java8-multiarch
+    tty: true
+    stdin_open: true
+    ports:
+      - "25565:25565"
+    environment:
+      TYPE: FORGE
+      EULA: TRUE
+      MEMORY: 4096M
+      MAX_PLAYERS: 10
+      ONLINE_MODE: false
+      REMOVE_OLD_MODS: TRUE
+      VERSION: 1.12.2
+      # FORGE_VERSION: 1.12.2
+    volumes:
+      - "${DATA_DIR}-industrial:/data"
+      - "${PLUGINS_DIR}-industrial:/plugins"
+      - "${MODS_DIR}-industrial:/mods"
