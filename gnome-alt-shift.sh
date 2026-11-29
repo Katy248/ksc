@@ -1,7 +1,13 @@
 #!/bin/bash
 
-gsettings set org.gnome.desktop.wm.keybindings switch-input-source "['<Super>Space', '<Shift>Alt_L', '<Shift>Alt_R']"
-gsettings get org.gnome.desktop.wm.keybindings switch-input-source
+function set_key_bind() {
+  local key=$1
+  local val=$2
 
-gsettings set org.gnome.desktop.wm.keybindings switch-input-source-backward "['<Alt>Shift_L', '<Alt>Shift_R']"
-gsettings get org.gnome.desktop.wm.keybindings switch-input-source-backward
+  gsettings set org.gnome.desktop.wm.keybindings "${key}" "${val}"
+  gsettings get org.gnome.desktop.wm.keybindings "${key}"
+}
+
+set_key_bind switch-input-source "['<Shift>Alt_L', '<Shift>Alt_R']"
+
+set_key_bind switch-input-source-backward "['<Alt>Shift_L', '<Alt>Shift_R']"
