@@ -1,0 +1,131 @@
+token_manager:
+  jwt_secret: jAp#P7K4jc64aeD^fY!cqSMz5&vx#g*Z
+machine_auth_api_key: sj+gT1mAOvER3-!9lMn5XEg3&83j^4IE
+system_user_api_key: 1=maVrvuWHDszEJh0Y##TNiverfR80.D
+transfer_secret: rhFfdYTdwhO29Eqp2JsTYP@9K4Qx2w.3
+url_signing_secret: Blwgz&$ChV%BQ$.YWJ.g!C^Mg6m&%tSq
+system_user_id: 157afd67-8f25-40dd-a29e-776937124ee5
+admin_user_id: d116cc84-eed9-483c-a311-c0dcb45cc51a
+graph:
+  application:
+    id: 63103205-2a8e-4ccf-a72f-a2449f7d6f1c
+  events:
+    tls_insecure: true
+  spaces:
+    insecure: true
+  identity:
+    ldap:
+      bind_password: =@8b%8476=etbD$dVGsW^Cu^^ld$^sbU
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G
+idp:
+  ldap:
+    bind_password: Y+$7+%yZAOn=8anV08NrNb&1%pMI1L6X
+idm:
+  service_user_passwords:
+    admin_password: Modely#247-ydtd
+    idm_password: =@8b%8476=etbD$dVGsW^Cu^^ld$^sbU
+    reva_password: ^IlN6lxC0*PfAHJTFVs3g6trS2d5R1Tf
+    idp_password: Y+$7+%yZAOn=8anV08NrNb&1%pMI1L6X
+collaboration:
+  wopi:
+    secret: qrl^2N*1Xd48QV4Qiu3A5hvHW.==.0$D
+  app:
+    insecure: true
+proxy:
+  oidc:
+    insecure: true
+  insecure_backends: true
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G
+frontend:
+  app_handler:
+    insecure: true
+  archiver:
+    insecure: true
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G
+  ocdav:
+    insecure: true
+auth_basic:
+  auth_providers:
+    ldap:
+      bind_password: ^IlN6lxC0*PfAHJTFVs3g6trS2d5R1Tf
+auth_bearer:
+  auth_providers:
+    oidc:
+      insecure: true
+users:
+  drivers:
+    ldap:
+      bind_password: ^IlN6lxC0*PfAHJTFVs3g6trS2d5R1Tf
+groups:
+  drivers:
+    ldap:
+      bind_password: ^IlN6lxC0*PfAHJTFVs3g6trS2d5R1Tf
+ocm:
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G
+thumbnails:
+  thumbnail:
+    transfer_secret: rYA%ejZ%#9b+wx7aF7nDwJbtLDwdPvBv
+    webdav_allow_insecure: true
+    cs3_allow_insecure: true
+search:
+  events:
+    tls_insecure: true
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G
+audit:
+  events:
+    tls_insecure: true
+settings:
+  service_account_ids:
+  - a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+sharing:
+  events:
+    tls_insecure: true
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G
+storage_users:
+  events:
+    tls_insecure: true
+  mount_id: 34205f4c-1062-4f4e-9307-2cdeb5c63cd6
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G
+notifications:
+  notifications:
+    events:
+      tls_insecure: true
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G
+nats:
+  nats:
+    tls_skip_verify_client_cert: true
+gateway:
+  storage_registry:
+    storage_users_mount_id: 34205f4c-1062-4f4e-9307-2cdeb5c63cd6
+userlog:
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G
+auth_service:
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G
+clientlog:
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G
+activitylog:
+  service_account:
+    service_account_id: a45c71ee-b63c-4e9b-8e10-1d4a6722b3e0
+    service_account_secret: 7TwjR1TzG77#tq4WH5ibQeUmy2KoPp^G

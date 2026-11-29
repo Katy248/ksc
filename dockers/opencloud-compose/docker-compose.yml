@@ -1,0 +1,22 @@
+services:
+  opencloud:
+    image: opencloudeu/opencloud-rolling:latest
+    user: 1000:1000
+    entrypoint:
+      - /bin/sh
+    command: ["-c", "opencloud init || true; opencloud server"]
+    environment:
+      OC_URL: https://${OC_DOMAIN}
+      PROXY_TLS: "false"
+      OC_INSECURE: true
+      IDM_ADMIN_PASSWORD: "${INITIAL_ADMIN_PASSWORD}"
+      OC_DEFAULT_LANGUAGE: 'ru'
+      PROXY_HTTP_ADDR: 0.0.0.0:9200
+    volumes:
+      # - ./config/:/etc/opencloud
+      - ${OC_DATA_DIR:-opencloud-data}:/var/lib/opencloud
+    restart: always
+    ports:
+      # - 9200:9200
+      - "127.0.0.1:9200:9200"
+    network_mode: host

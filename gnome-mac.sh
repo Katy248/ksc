@@ -15,3 +15,7 @@ set_key_bind switch-input-source-backward "[]"
 
 set_key_bind toggle-fullscreen "['<Super><Shift>F', '<Alt><Shift>F']"
 set_key_bind close "['<Super>Q', '<Alt>Q']"
+
+
+
+gsettings set org.gnome.desktop.wm.preferences resize-with-right-button true
