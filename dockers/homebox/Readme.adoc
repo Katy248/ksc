@@ -1,0 +1,8 @@
+# Homebox compose
+
+Run:
+
+[bash,source]
+----
+docker compose up -d
+----

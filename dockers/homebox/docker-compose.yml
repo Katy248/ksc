@@ -10,4 +10,4 @@ services:
       HBOX_OPTION_TRUST_PROXY: true
       TZ: "${TZ}"
     volumes:
-      - /mnt/3d1d1d2c-f491-455f-b6fe-c1c147761c82:/data
+      - ${DATA_DIR}:/data
