@@ -1,4 +1,4 @@
-# Homebox compose
+# https://homebox.software/en/[Homebox] compose
 
 Run:
 
@@ -6,3 +6,6 @@ Run:
 ----
 docker compose up -d
 ----
+
+Config reference https://homebox.software/en/quick-start/configure/
+
